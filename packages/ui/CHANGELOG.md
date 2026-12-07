@@ -1,5 +1,16 @@
 # @nukta-solutions/ui
 
+## 0.5.0
+
+### Minor Changes
+
+- 5a5782d: First public release on npmjs under the `@nukta` scope (renamed from `@nukta-solutions`), MIT licensed. `@nukta/ui` no longer bundles the Clash Display font; headings fall back to Inter unless the app self-hosts Clash Display.
+
+### Patch Changes
+
+- Updated dependencies [5a5782d]
+  - @nukta/tokens@0.3.0
+
 ## 0.4.0
 
 ### Minor Changes
