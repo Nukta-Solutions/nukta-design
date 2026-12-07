@@ -22,8 +22,8 @@ export const Families: Story = {
         </div>
       ))}
       <p className="text-muted-foreground text-sm">
-        All text uses <strong>Inter</strong>. Apps can self-host Clash Display for headings; the font
-        stack already prefers it.
+        All text uses <strong>Inter</strong>. Apps can self-host Clash Display for headings; the
+        font stack already prefers it.
       </p>
     </div>
   ),

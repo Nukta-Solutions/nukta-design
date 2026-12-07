@@ -30,7 +30,7 @@ Stack: React 19, Vite, React Router (data mode), Tailwind CSS v4, `@nukta/ui`.
 | `src/main.tsx`                  | Fonts, global CSS, theme, tooltip and toast providers, the router  |
 | `src/router.tsx`                | Routes. Pages other than the dashboard load lazily                 |
 | `src/components/app-layout.tsx` | `AppShell`: sidebar on desktop, slide-in navigation on mobile      |
-| `src/index.css`                 | Tailwind + `@nukta/ui/styles.css` + the `@source` line   |
+| `src/index.css`                 | Tailwind + `@nukta/ui/styles.css` + the `@source` line             |
 | `src/pages/`                    | Example pages: dashboard, projects (table + dialog), settings, 404 |
 
 ## Deploying

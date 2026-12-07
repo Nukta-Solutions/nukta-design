@@ -3,13 +3,13 @@
 The internal design system for Nukta Solutions products. Every product installs it as packages,
 so they all look and behave the same, and new projects start fast.
 
-| Package                                      | What it is                                                                                 |
-| -------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| [`@nukta/tokens`](packages/tokens) | Semantic design tokens as CSS variables, a Tailwind v4 `@theme`, and JSON (for Figma sync) |
-| [`@nukta/ui`](packages/ui)         | Accessible React 19 components (Radix UI + Tailwind v4 + cva) that consume tokens only     |
-| [`@nukta/config`](packages/config) | Shared tsconfig, ESLint flat config (with the design-token rule) and Prettier              |
-| [`apps/docs`](apps/docs)                     | Storybook: every component, plus the token set                                             |
-| [`templates/starter`](templates/starter)     | Next.js App Router starter, pre-wired with Nukta UI                                        |
+| Package                                  | What it is                                                                                 |
+| ---------------------------------------- | ------------------------------------------------------------------------------------------ |
+| [`@nukta/tokens`](packages/tokens)       | Semantic design tokens as CSS variables, a Tailwind v4 `@theme`, and JSON (for Figma sync) |
+| [`@nukta/ui`](packages/ui)               | Accessible React 19 components (Radix UI + Tailwind v4 + cva) that consume tokens only     |
+| [`@nukta/config`](packages/config)       | Shared tsconfig, ESLint flat config (with the design-token rule) and Prettier              |
+| [`apps/docs`](apps/docs)                 | Storybook: every component, plus the token set                                             |
+| [`templates/starter`](templates/starter) | Next.js App Router starter, pre-wired with Nukta UI                                        |
 
 **Brand:** primary navy `#15244F`, accent blue `#0282C9` and highlight amber `#FFBA00`, all taken
 from the Nukta logo. Everything uses **Inter**. Light and dark

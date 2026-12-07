@@ -19,8 +19,8 @@ layout shell, light/dark theme, toasts and example pages.
 
 ## How Nukta UI is wired
 
-| File               | What it does                                                             |
-| ------------------ | ------------------------------------------------------------------------ |
+| File               | What it does                                                   |
+| ------------------ | -------------------------------------------------------------- |
 | `app/globals.css`  | Imports Tailwind, then `@nukta/ui/styles.css`, plus `@source`  |
 | `app/layout.tsx`   | Imports `@nukta/ui/fonts.css`, adds Theme, Tooltip and Toaster |
 | `eslint.config.js` | Uses `@nukta/config`, which flags hardcoded colors             |
