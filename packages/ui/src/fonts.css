@@ -1,16 +1,16 @@
 /*
- * Nukta brand fonts: Inter (UI/body) and Clash Display (headings).
- * Import once from your root layout:  import "@nukta-solutions/ui/fonts.css";
+ * Nukta brand font: Inter (variable, via @fontsource, SIL OFL).
+ * Import once from your root layout:  import "@nukta/ui/fonts.css";
  *
- * Clash Display © Indian Type Foundry, ITF Free Font License — internal Nukta use only,
- * do not redistribute outside the organization. See fonts/ClashDisplay-LICENSE.txt.
+ * Clash Display is intentionally not bundled (internal-use-only license). Apps that have the
+ * font can declare their own @font-face for "Clash Display"; headings will pick it up.
  */
 @import "@fontsource-variable/inter";
-
-@font-face {
-  font-family: "Clash Display";
-  src: url("./fonts/ClashDisplay-Variable.woff2") format("woff2");
-  font-weight: 200 700;
-  font-style: normal;
-  font-display: swap;
-}
+/*
+ * Nukta brand font: Inter (variable, via @fontsource, SIL OFL).
+ * Import once from your root layout:  import "@nukta/ui/fonts.css";
+ *
+ * Clash Display is intentionally not bundled (internal-use-only license). Apps that have the
+ * font can declare their own @font-face for "Clash Display"; headings will pick it up.
+ */
+@import "@fontsource-variable/inter";

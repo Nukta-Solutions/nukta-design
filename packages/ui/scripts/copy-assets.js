@@ -8,5 +8,4 @@ const dist = resolve(root, "dist");
 mkdirSync(dist, { recursive: true });
 cpSync(resolve(root, "src/styles.css"), resolve(dist, "styles.css"));
 cpSync(resolve(root, "src/fonts.css"), resolve(dist, "fonts.css"));
-cpSync(resolve(root, "src/fonts"), resolve(dist, "fonts"), { recursive: true });
-console.log("✓ copied styles.css, fonts.css and fonts/ to dist");
+console.log("✓ copied styles.css and fonts.css to dist");
