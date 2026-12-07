@@ -1,6 +1,6 @@
 {
   "name": "@nukta/config",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Shared TypeScript, ESLint and Prettier configuration for Nukta projects",
   "type": "module",
   "license": "MIT",

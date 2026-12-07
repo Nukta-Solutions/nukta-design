@@ -1,5 +1,11 @@
 # @nukta-solutions/config
 
+## 0.2.1
+
+### Patch Changes
+
+- 38a8c34: Add a README to each package so the npm pages show install and usage instructions.
+
 ## 0.2.0
 
 ### Minor Changes
