@@ -1,5 +1,5 @@
 {
-  "name": "@nukta-solutions/docs",
+  "name": "@nukta/docs",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -10,8 +10,8 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@nukta-solutions/tokens": "workspace:*",
-    "@nukta-solutions/ui": "workspace:*",
+    "@nukta/tokens": "workspace:*",
+    "@nukta/ui": "workspace:*",
     "lucide-react": "^1.55.0",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
@@ -19,7 +19,7 @@
     "recharts": "^3.10.1"
   },
   "devDependencies": {
-    "@nukta-solutions/config": "workspace:*",
+    "@nukta/config": "workspace:*",
     "@storybook/addon-a11y": "^10.6.1",
     "@storybook/addon-docs": "^10.6.1",
     "@storybook/addon-themes": "^10.6.1",

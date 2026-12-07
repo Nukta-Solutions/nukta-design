@@ -38,7 +38,7 @@ import {
   TableRow,
   toast,
   Toaster,
-} from "@nukta-solutions/ui";
+} from "@nukta/ui";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { CalendarClock, CreditCard, Receipt, RefreshCw, SearchX, Wallet } from "lucide-react";
 import { useMemo, useState } from "react";

@@ -45,7 +45,7 @@ import {
   StatCard,
   StatusIndicator,
   useKeyboardShortcut,
-} from "@nukta-solutions/ui";
+} from "@nukta/ui";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import {
   BarChart3,

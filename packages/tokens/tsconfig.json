@@ -1,5 +1,5 @@
 {
-  "extends": "@nukta-solutions/config/tsconfig/base.json",
+  "extends": "@nukta/config/tsconfig/base.json",
   "compilerOptions": {
     "types": ["node"]
   },

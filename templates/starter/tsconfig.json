@@ -1,5 +1,5 @@
 {
-  "extends": "@nukta-solutions/config/tsconfig/nextjs.json",
+  "extends": "@nukta/config/tsconfig/nextjs.json",
   "compilerOptions": {
     "paths": { "@/*": ["./*"] }
   },

@@ -1,6 +1,6 @@
-import "@nukta-solutions/ui/fonts.css";
+import "@nukta/ui/fonts.css";
 import "./globals.css";
-import { Toaster, TooltipProvider } from "@nukta-solutions/ui";
+import { Toaster, TooltipProvider } from "@nukta/ui";
 import type { Metadata } from "next";
 import { ThemeProvider } from "@/components/theme-provider";
 import { siteConfig } from "@/lib/site";

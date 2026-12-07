@@ -19,7 +19,7 @@ import {
   SelectValue,
   Textarea,
   toast,
-} from "@nukta-solutions/ui";
+} from "@nukta/ui";
 import { Plus } from "lucide-react";
 import { useState } from "react";
 

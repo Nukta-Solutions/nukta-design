@@ -1,3 +1,3 @@
-import react from "@nukta-solutions/config/eslint/react";
+import react from "@nukta/config/eslint/react";
 
 export default react;

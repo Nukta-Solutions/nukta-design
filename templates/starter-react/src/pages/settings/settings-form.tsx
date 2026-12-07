@@ -17,7 +17,7 @@ import {
   TabsList,
   TabsTrigger,
   toast,
-} from "@nukta-solutions/ui";
+} from "@nukta/ui";
 
 export function SettingsForm() {
   function save(event: React.FormEvent<HTMLFormElement>) {

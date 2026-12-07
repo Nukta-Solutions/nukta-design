@@ -11,7 +11,7 @@ import {
   SidebarMenuButton,
   SidebarMenuItem,
   SidebarRail,
-} from "@nukta-solutions/ui";
+} from "@nukta/ui";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { products, siteConfig } from "@/lib/site";

@@ -1,5 +1,5 @@
 {
-  "extends": "@nukta-solutions/config/tsconfig/react-library.json",
+  "extends": "@nukta/config/tsconfig/react-library.json",
   "compilerOptions": {
     "types": ["node", "vitest/globals", "@testing-library/jest-dom"]
   },

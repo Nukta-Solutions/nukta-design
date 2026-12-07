@@ -22,7 +22,7 @@ import {
   Switch,
   toast,
   Toaster,
-} from "@nukta-solutions/ui";
+} from "@nukta/ui";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { MoreHorizontal, Plus, RefreshCw } from "lucide-react";
 import { useMemo, useState } from "react";

@@ -13,7 +13,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@nukta-solutions/ui";
+} from "@nukta/ui";
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { projects, stats, statusVariant } from "@/lib/data";

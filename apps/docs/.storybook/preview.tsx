@@ -1,4 +1,4 @@
-import "@nukta-solutions/ui/fonts.css";
+import "@nukta/ui/fonts.css";
 import "./storybook.css";
 import { withThemeByClassName } from "@storybook/addon-themes";
 import type { Preview } from "@storybook/react-vite";

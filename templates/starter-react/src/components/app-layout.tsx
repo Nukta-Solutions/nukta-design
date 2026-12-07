@@ -5,7 +5,7 @@ import {
   SidebarProvider,
   SidebarTrigger,
   SkipLink,
-} from "@nukta-solutions/ui";
+} from "@nukta/ui";
 import { Outlet } from "react-router";
 import { AppSidebar } from "./app-sidebar";
 import { NavUser } from "./nav-user";

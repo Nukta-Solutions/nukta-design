@@ -9,26 +9,26 @@ components built on Radix UI and Tailwind CSS v4.
 
 | Package                   | What it is                                                         |
 | ------------------------- | ------------------------------------------------------------------ |
-| `@nukta-solutions/tokens` | Semantic tokens as CSS variables, a Tailwind v4 `@theme`, and JSON |
-| `@nukta-solutions/ui`     | React components that use tokens only                              |
-| `@nukta-solutions/config` | Shared TypeScript, ESLint and Prettier config                      |
+| `@nukta/tokens` | Semantic tokens as CSS variables, a Tailwind v4 `@theme`, and JSON |
+| `@nukta/ui`     | React components that use tokens only                              |
+| `@nukta/config` | Shared TypeScript, ESLint and Prettier config                      |
 
 ## Using it in an app
 
 ```bash
-pnpm add @nukta-solutions/ui
+pnpm add @nukta/ui
 ```
 
 ```css
 /* app/globals.css */
 @import "tailwindcss";
-@import "@nukta-solutions/ui/styles.css";
-@source "../node_modules/@nukta-solutions/ui/dist";
+@import "@nukta/ui/styles.css";
+@source "../node_modules/@nukta/ui/dist";
 ```
 
 ```tsx
 // app/layout.tsx
-import "@nukta-solutions/ui/fonts.css";
+import "@nukta/ui/fonts.css";
 import "./globals.css";
 ```
 

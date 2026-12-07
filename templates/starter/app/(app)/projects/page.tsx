@@ -1,4 +1,4 @@
-import { PageHeader } from "@nukta-solutions/ui";
+import { PageHeader } from "@nukta/ui";
 import type { Metadata } from "next";
 import { projects } from "@/lib/data";
 import { NewProjectDialog } from "./new-project-dialog";

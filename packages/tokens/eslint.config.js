@@ -1,3 +1,3 @@
-import base from "@nukta-solutions/config/eslint/base";
+import base from "@nukta/config/eslint/base";
 
 export default base;

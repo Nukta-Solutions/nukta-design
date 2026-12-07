@@ -1,6 +1,6 @@
 # Changesets
 
-Every PR that changes a published package (`@nukta-solutions/tokens`, `ui`, `config`) needs a changeset:
+Every PR that changes a published package (`@nukta/tokens`, `ui`, `config`) needs a changeset:
 
 ```bash
 pnpm changeset
