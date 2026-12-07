@@ -5,7 +5,7 @@ const config: StorybookConfig = {
   stories: [
     "../stories/**/*.mdx",
     "../stories/**/*.stories.tsx",
-    // Component stories live next to their components in @nukta-solutions/ui.
+    // Component stories live next to their components in @nukta/ui.
     "../../../packages/ui/src/**/*.stories.tsx",
   ],
   addons: ["@storybook/addon-docs", "@storybook/addon-a11y", "@storybook/addon-themes"],

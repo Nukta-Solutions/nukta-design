@@ -11,7 +11,7 @@ import {
   Kbd,
   KbdGroup,
   useKeyboardShortcut,
-} from "@nukta-solutions/ui";
+} from "@nukta/ui";
 import { Search } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useState } from "react";

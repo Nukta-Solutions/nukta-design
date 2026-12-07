@@ -1,3 +1,3 @@
-import next from "@nukta-solutions/config/eslint/next";
+import next from "@nukta/config/eslint/next";
 
 export default next;

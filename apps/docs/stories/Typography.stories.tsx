@@ -1,4 +1,4 @@
-import { fontFamily, fontSize, fontWeight } from "@nukta-solutions/tokens";
+import { fontFamily, fontSize, fontWeight } from "@nukta/tokens";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {
@@ -22,8 +22,8 @@ export const Families: Story = {
         </div>
       ))}
       <p className="text-muted-foreground text-sm">
-        Headings (<code>h1</code>–<code>h3</code>) use <strong>Clash Display</strong>. All other
-        text uses <strong>Inter</strong>.
+        All text uses <strong>Inter</strong>. Apps can self-host Clash Display for headings; the
+        font stack already prefers it.
       </p>
     </div>
   ),

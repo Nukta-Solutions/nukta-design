@@ -3,74 +3,57 @@
 The internal design system for Nukta Solutions products. Every product installs it as packages,
 so they all look and behave the same, and new projects start fast.
 
-| Package                                      | What it is                                                                                 |
-| -------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| [`@nukta-solutions/tokens`](packages/tokens) | Semantic design tokens as CSS variables, a Tailwind v4 `@theme`, and JSON (for Figma sync) |
-| [`@nukta-solutions/ui`](packages/ui)         | Accessible React 19 components (Radix UI + Tailwind v4 + cva) that consume tokens only     |
-| [`@nukta-solutions/config`](packages/config) | Shared tsconfig, ESLint flat config (with the design-token rule) and Prettier              |
-| [`apps/docs`](apps/docs)                     | Storybook: every component, plus the token set                                             |
-| [`templates/starter`](templates/starter)     | Next.js App Router starter, pre-wired with Nukta UI                                        |
+| Package                                  | What it is                                                                                 |
+| ---------------------------------------- | ------------------------------------------------------------------------------------------ |
+| [`@nukta/tokens`](packages/tokens)       | Semantic design tokens as CSS variables, a Tailwind v4 `@theme`, and JSON (for Figma sync) |
+| [`@nukta/ui`](packages/ui)               | Accessible React 19 components (Radix UI + Tailwind v4 + cva) that consume tokens only     |
+| [`@nukta/config`](packages/config)       | Shared tsconfig, ESLint flat config (with the design-token rule) and Prettier              |
+| [`apps/docs`](apps/docs)                 | Storybook: every component, plus the token set                                             |
+| [`templates/starter`](templates/starter) | Next.js App Router starter, pre-wired with Nukta UI                                        |
 
 **Brand:** primary navy `#15244F`, accent blue `#0282C9` and highlight amber `#FFBA00`, all taken
-from the Nukta logo. Headings use **Clash Display**; everything else uses **Inter**. Light and dark
+from the Nukta logo. Everything uses **Inter**. Light and dark
 modes are built in.
 
 ---
 
 ## Using Nukta UI in an app
 
-### 1. Authenticate with GitHub Packages (once per machine or CI)
-
-Packages are private under the `Nukta-Solutions` GitHub org. Create a GitHub token with
-`read:packages`, then:
+### 1. Install
 
 ```bash
-# ~/.npmrc  (never commit tokens)
-//npm.pkg.github.com/:_authToken=YOUR_TOKEN
-```
-
-And in the app repo:
-
-```bash
-# .npmrc
-@nukta-solutions:registry=https://npm.pkg.github.com
-```
-
-### 2. Install
-
-```bash
-pnpm add @nukta-solutions/ui
-pnpm add -D tailwindcss @tailwindcss/postcss @nukta-solutions/config
+pnpm add @nukta/ui
+pnpm add -D tailwindcss @tailwindcss/postcss @nukta/config
 ```
 
 `react`, `react-dom` (19) and `tailwindcss` (4) are peer dependencies.
 Using `Chart`? Also run `pnpm add recharts react-is`. recharts is an optional peer, so your charts and
 Nukta UI share one copy of it.
 
-### 3. Global CSS
+### 2. Global CSS
 
 ```css
 /* app/globals.css */
 @import "tailwindcss";
-@import "@nukta-solutions/ui/styles.css";
+@import "@nukta/ui/styles.css";
 
 /* Let Tailwind find the classes used inside Nukta UI components. */
-@source "../node_modules/@nukta-solutions/ui/dist";
+@source "../node_modules/@nukta/ui/dist";
 ```
 
 - The `@source` path is **relative to the CSS file**. Above, `globals.css` is in `app/`, so it goes
   up one level to `node_modules`. If your CSS lives in `src/app/globals.css`, use
-  `@source "../../node_modules/@nukta-solutions/ui/dist";`.
+  `@source "../../node_modules/@nukta/ui/dist";`.
 - Import `styles.css` **after** `tailwindcss`. It replaces Tailwind's default palette with Nukta's
   semantic tokens.
 
-### 4. Fonts and providers
+### 3. Fonts and providers
 
 ```tsx
 // app/layout.tsx
-import "@nukta-solutions/ui/fonts.css"; // Inter + Clash Display, self-hosted
+import "@nukta/ui/fonts.css"; // Inter, self-hosted
 import "./globals.css";
-import { Toaster, TooltipProvider } from "@nukta-solutions/ui";
+import { Toaster, TooltipProvider } from "@nukta/ui";
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -86,10 +69,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 }
 ```
 
-### 5. Use components
+### 4. Use components
 
 ```tsx
-import { Button, Card, CardContent, CardHeader, CardTitle, toast } from "@nukta-solutions/ui";
+import { Button, Card, CardContent, CardHeader, CardTitle, toast } from "@nukta/ui";
 
 <Card>
   <CardHeader>
@@ -101,11 +84,11 @@ import { Button, Card, CardContent, CardHeader, CardTitle, toast } from "@nukta-
 </Card>;
 ```
 
-### 6. Lint with the design-system rule
+### 5. Lint with the design-system rule
 
 ```js
 // eslint.config.js
-import next from "@nukta-solutions/config/eslint/next"; // or /eslint/react, /eslint/base
+import next from "@nukta/config/eslint/next"; // or /eslint/react, /eslint/base
 export default next;
 ```
 
@@ -129,7 +112,7 @@ does this for you. The `dark:` variant works for both the class and the OS prefe
 | Z-index | `z-(--z-dropdown)`, `z-(--z-modal)`, `z-(--z-toast)`, …                                                                                                                                                                                      |
 | Motion  | `duration-(--duration-fast)`, `ease-standard`, `ease-emphasized`                                                                                                                                                                             |
 
-Raw values for tooling: `import tokens from "@nukta-solutions/tokens/tokens.json"`.
+Raw values for tooling: `import tokens from "@nukta/tokens/tokens.json"`.
 
 ---
 
@@ -140,8 +123,8 @@ Requirements: Node 22+, pnpm 11 (`corepack enable`).
 ```bash
 pnpm install
 pnpm dev                     # watch-build packages + Storybook (localhost:6006) + starter (localhost:3000)
-pnpm --filter @nukta-solutions/docs dev       # Storybook only
-pnpm --filter @nukta-solutions/starter dev    # starter only (run `pnpm build` once first)
+pnpm --filter @nukta/docs dev       # Storybook only
+pnpm --filter @nukta/starter dev    # starter only (run `pnpm build` once first)
 
 pnpm build        # build everything (Turborepo, cached)
 pnpm test         # Vitest + Testing Library, token contrast tests, lint-rule tests
@@ -178,17 +161,17 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full rules.
 
 ## Releasing
 
-Releases use [Changesets](https://github.com/changesets/changesets) and publish to GitHub Packages.
+Releases use [Changesets](https://github.com/changesets/changesets) and publish to npmjs.
 
 1. In your PR, run `pnpm changeset`, pick packages and a bump type, and write a summary. CI fails
    if a published package changed without a changeset.
 2. When the PR merges to `main`, the **Release** workflow opens or updates a
    **"chore(release): version packages"** PR. That PR bumps versions and updates the CHANGELOGs.
-3. Merging that PR publishes the changed packages to GitHub Packages and creates GitHub releases.
+3. Merging that PR publishes the changed packages to npmjs (with provenance) and creates GitHub releases.
 
 One-time repo setup: in **Settings → Actions → General**, enable _"Allow GitHub Actions to create
-and approve pull requests"_. The workflow publishes with the built-in `GITHUB_TOKEN`
-(`packages: write`).
+and approve pull requests"_. The workflow publishes with an npm **Automation** token stored as the `NPM_TOKEN` repo secret
+(Settings → Secrets and variables → Actions). The packages are public under the `@nukta` npm org.
 
 ---
 
@@ -199,7 +182,7 @@ and approve pull requests"_. The workflow publishes with the built-in `GITHUB_TO
 | **Next.js** (`templates/starter`)            | Public sites, SEO, content, apps with their own server routes or auth                                   | `Nukta-Solutions/nukta-starter`       |
 | **React + Vite** (`templates/starter-react`) | Dashboards, admin panels and internal tools behind a login that talk to an API. Deploys as static files | `Nukta-Solutions/nukta-starter-react` |
 
-Both use the same shell from `@nukta-solutions/ui`:
+Both use the same shell from `@nukta/ui`:
 
 - a collapsible `Sidebar` with the `ProductSwitcher`
 - a user menu in the sidebar footer
@@ -234,7 +217,6 @@ node scripts/export-starter.mjs starter-react ../nukta-starter-react
 ## Fonts and licensing
 
 - **Inter** is under the SIL Open Font License, via `@fontsource-variable/inter`.
-- **Clash Display** is © Indian Type Foundry, under the ITF Free Font License
-  (`packages/ui/src/fonts/ClashDisplay-LICENSE.txt`). The license allows self-hosting on Nukta's own
-  sites and apps and sharing inside the company. It does **not** allow redistribution to third
-  parties. Keep `@nukta-solutions/ui` private, and don't give the font files to outside contractors.
+- **Clash Display** (© Indian Type Foundry, ITF Free Font License) is **not** bundled, because the
+  license forbids redistribution. Nukta's own apps may self-host it and add their own `@font-face`;
+  the heading font stack already prefers it and falls back to Inter.

@@ -9,7 +9,7 @@ import {
   SidebarMenuButton,
   SidebarMenuItem,
   SidebarRail,
-} from "@nukta-solutions/ui";
+} from "@nukta/ui";
 import { Link, useLocation } from "react-router";
 import { products, siteConfig } from "@/lib/site";
 import { LogoMark } from "./logo";

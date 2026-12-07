@@ -1,6 +1,6 @@
-import "@nukta-solutions/ui/fonts.css";
+import "@nukta/ui/fonts.css";
 import "./index.css";
-import { Toaster, TooltipProvider } from "@nukta-solutions/ui";
+import { Toaster, TooltipProvider } from "@nukta/ui";
 import { ThemeProvider } from "next-themes";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";

@@ -14,7 +14,7 @@ import {
   TableHeader,
   TableRow,
   toast,
-} from "@nukta-solutions/ui";
+} from "@nukta/ui";
 import { MoreHorizontal } from "lucide-react";
 import { statusVariant, type projects as Projects } from "@/lib/data";
 

@@ -1,17 +1,17 @@
 {
-  "name": "@nukta-solutions/config",
+  "name": "@nukta/config",
   "version": "0.1.1",
   "description": "Shared TypeScript, ESLint and Prettier configuration for Nukta projects",
   "type": "module",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Nukta-Solutions/nukta-design.git",
     "directory": "packages/config"
   },
   "publishConfig": {
-    "registry": "https://npm.pkg.github.com",
-    "access": "restricted"
+    "access": "public",
+    "provenance": true
   },
   "files": [
     "eslint",

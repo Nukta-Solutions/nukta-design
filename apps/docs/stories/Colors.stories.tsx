@@ -4,7 +4,7 @@ import {
   semanticColorNames,
   semanticColors,
   type ColorMode,
-} from "@nukta-solutions/tokens";
+} from "@nukta/tokens";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {

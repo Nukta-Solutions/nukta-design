@@ -40,7 +40,7 @@ import {
   SelectValue,
   Step,
   Stepper,
-} from "@nukta-solutions/ui";
+} from "@nukta/ui";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { Plus } from "lucide-react";
 

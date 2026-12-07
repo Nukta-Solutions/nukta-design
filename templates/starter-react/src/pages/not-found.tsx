@@ -1,4 +1,4 @@
-import { Button } from "@nukta-solutions/ui";
+import { Button } from "@nukta/ui";
 import { Link } from "react-router";
 
 export function NotFoundPage() {

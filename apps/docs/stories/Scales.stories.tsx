@@ -1,4 +1,4 @@
-import { duration, easing, radius, shadow, spacingSteps, zIndex } from "@nukta-solutions/tokens";
+import { duration, easing, radius, shadow, spacingSteps, zIndex } from "@nukta/tokens";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {

@@ -1,17 +1,17 @@
 {
-  "name": "@nukta-solutions/tokens",
+  "name": "@nukta/tokens",
   "version": "0.2.0",
   "description": "Nukta design tokens: semantic CSS variables, Tailwind v4 theme and JSON",
   "type": "module",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Nukta-Solutions/nukta-design.git",
     "directory": "packages/tokens"
   },
   "publishConfig": {
-    "registry": "https://npm.pkg.github.com",
-    "access": "restricted"
+    "access": "public",
+    "provenance": true
   },
   "sideEffects": [
     "*.css"
@@ -38,7 +38,7 @@
     "test": "vitest run"
   },
   "devDependencies": {
-    "@nukta-solutions/config": "workspace:*",
+    "@nukta/config": "workspace:*",
     "@types/node": "^22.20.5",
     "culori": "^4.0.2",
     "@types/culori": "^4.0.0",

@@ -1,12 +1,12 @@
 /*
- * @nukta-solutions/ui styles.
+ * @nukta/ui styles.
  *
  * Import AFTER Tailwind in your app's global stylesheet:
  *   @import "tailwindcss";
- *   @import "@nukta-solutions/ui/styles.css";
- *   @source "../node_modules/@nukta-solutions/ui/dist";
+ *   @import "@nukta/ui/styles.css";
+ *   @source "../node_modules/@nukta/ui/dist";
  */
-@import "@nukta-solutions/tokens/theme.css";
+@import "@nukta/tokens/theme.css";
 @import "tw-animate-css";
 
 @layer base {

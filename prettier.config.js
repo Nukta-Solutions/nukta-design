@@ -1,1 +1,1 @@
-export { default } from "@nukta-solutions/config/prettier";
+export { default } from "@nukta/config/prettier";

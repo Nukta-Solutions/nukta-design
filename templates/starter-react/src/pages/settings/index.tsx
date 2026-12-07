@@ -1,4 +1,4 @@
-import { PageHeader } from "@nukta-solutions/ui";
+import { PageHeader } from "@nukta/ui";
 import { SettingsForm } from "./settings-form";
 
 export function SettingsPage() {

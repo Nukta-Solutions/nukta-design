@@ -9,7 +9,7 @@ import {
   Kbd,
   KbdGroup,
   useKeyboardShortcut,
-} from "@nukta-solutions/ui";
+} from "@nukta/ui";
 import { Search } from "lucide-react";
 import { useNavigate } from "react-router";
 import { useState } from "react";

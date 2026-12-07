@@ -1,6 +1,6 @@
 "use client";
 
-import { AccountMenu, AppLauncher, DropdownMenuItem } from "@nukta-solutions/ui";
+import { AccountMenu, AppLauncher, DropdownMenuItem } from "@nukta/ui";
 import { Settings } from "lucide-react";
 import Link from "next/link";
 import { products, siteConfig } from "@/lib/site";

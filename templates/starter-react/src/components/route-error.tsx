@@ -1,4 +1,4 @@
-import { Button } from "@nukta-solutions/ui";
+import { Button } from "@nukta/ui";
 import { isRouteErrorResponse, Link, useRouteError } from "react-router";
 
 /** Shown when a page throws or a lazy page fails to load. */
